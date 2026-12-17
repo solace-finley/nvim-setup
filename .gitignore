@@ -1,0 +1,6 @@
+# nvim-setup (solace-finley) local ignores
+*.swp
+tmp/
+dist/
+lazy-lock.json
+.DS_Store
